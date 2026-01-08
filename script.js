@@ -16,7 +16,7 @@ function showMenu() {
             <div class="menu-card" onclick="showSubPage('Order')">1. Order</div>
             <div class="menu-card" onclick="showSubPage('Stock')">2. Stock</div>
             <div class="menu-card" onclick="showSubPage('Waste MNG & ANA')">3. Waste MNG & ANA</div>
-            <div class="menu-card" onclick="showSubPage('Journal')">4. Journal</div>
+            <div class="menu-card" onclick="showSubPage('Journal')">4. Jedger</div>
         </div>
         <button onclick="location.reload()" style="background:#95a5a6; margin-top:20px;">Logout</button>
     `;
@@ -182,4 +182,5 @@ function updateCartUI() {
 }
 
 function clearCart() { if(confirm("ล้างตะกร้า?")) { cart = []; updateCartUI(); } }
+
 function confirmOrder() { if(cart.length > 0) { alert("สั่งซื้อสำเร็จ!"); cart = []; updateCartUI(); } }
